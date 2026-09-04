@@ -132,3 +132,7 @@ Enable comparison between agents, projects, and time periods.
 ### Investigation
 
 Allow users to filter the data and investigate specific performance patterns.
+<img width="1545" height="744" alt="Overview png" src="https://github.com/user-attachments/assets/7b0ca90d-500a-4c8a-af8f-31fc0cc5b498" />
+<img width="1209" height="740" alt="Agents_Performance png" src="https://github.com/user-attachments/assets/c158d926-40c2-472e-8cc1-ecb0e30f1563" />
+<img width="1330" height="750" alt="Operations_Performance png" src="https://github.com/user-attachments/assets/c8624917-9591-49b6-a5db-8bf2bc07758a" />
+<img width="1353" height="744" alt="12 08 2026_08 37 38_REC" src="https://github.com/user-attachments/assets/41f82d10-5d2c-489f-b12f-a92ef7b0a3d5" />
