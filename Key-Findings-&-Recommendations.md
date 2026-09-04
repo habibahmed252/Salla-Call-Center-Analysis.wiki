@@ -1,0 +1,15 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Key Findings &amp; Recommendations</h1><h2>Overall Performance</h2><p>The analyzed Call Center data shows strong overall operational performance.</p><p>The main observed KPIs are:</p>
+Metric | Result
+-- | --
+Average Efficiency | 89.9%
+Service Level | 91%
+Average ASA | 9.22 sec
+Abandonment Rate | 1.3%
+Handling Ratio | 98.7%
+Average Handled Calls | 5.95K
+
+<p>These results indicate a high handled-call ratio and relatively low overall abandonment.</p><hr><h2>Agent Performance Findings</h2><p>The analysis shows variation in performance between agents.</p><p>The dashboard allows users to identify:</p><ul><li><p>Higher-performing agents.</p></li><li><p>Agents with lower efficiency.</p></li><li><p>Differences in Service Level.</p></li><li><p>Differences in ASA.</p></li><li><p>Differences in abandoned calls.</p></li></ul><p>Rather than evaluating agents using a single metric, the dashboard combines multiple KPIs to provide a broader performance perspective.</p><hr><h2>Project-Level Findings</h2><p>The Call Center data is distributed across three projects.</p><p>Project performance is evaluated using:</p><ul><li><p>Efficiency</p></li><li><p>Abandonment Rate</p></li><li><p>Calls Offered</p></li><li><p>Calls Handled</p></li><li><p>Call volume</p></li></ul><p>The analysis helps identify projects that demonstrate stronger performance as well as projects that may require additional investigation.</p><hr><h2>Monthly Findings</h2><p>Monthly analysis reveals changes in operational demand and performance.</p><p>The dashboard enables comparison of:</p><ul><li><p>Forecasted vs Actual Calls</p></li><li><p>Calls Offered</p></li><li><p>Calls Handled</p></li><li><p>Abandoned Calls</p></li><li><p>Efficiency</p></li><li><p>ASA</p></li></ul><p>This can support capacity planning and help identify periods with unusual demand or performance changes.</p><hr><h1>Recommendations</h1><h2>1. Agent Development</h2><p>Review lower-performing agents and investigate potential training or coaching opportunities.</p><p>High-performing agents can also be studied to identify practices that may be useful across the wider team.</p><h2>2. Forecast Accuracy</h2><p>Investigate differences between Forecasted and Actual Call volumes to identify opportunities for improving forecasting methods.</p><h2>3. Project Monitoring</h2><p>Monitor project-level abandonment and handling performance to identify operational differences between projects.</p><h2>4. Capacity Planning</h2><p>Analyze periods with higher call volumes to support better staffing and capacity planning decisions.</p><h2>5. Continuous KPI Monitoring</h2><p>Continue monitoring Efficiency, Service Level, ASA, Abandonment Rate, and Handling Ratio over time to identify changes in performance.</p><h2>Important Note</h2><p>The findings and recommendations represent analytical observations based on the available dataset. Further operational investigation would be required before implementing business decisions.</p></body></html><!--EndFragment-->
+</body>
+</html>
